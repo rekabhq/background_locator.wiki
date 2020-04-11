@@ -75,10 +75,6 @@ void startLocationService(){
 
 3) Unregister the service when you are done:
 ```dart
-@override
-void dispose() {
-    IsolateNameServer.removePortNameMapping(_isolateName);
-    BackgroundLocator.unRegisterLocationUpdate();
-    super.dispose();
-}
+IsolateNameServer.removePortNameMapping(_isolateName);
+BackgroundLocator.unRegisterLocationUpdate();
 ```
