@@ -5,7 +5,7 @@ Add this to your project's pubspec.yaml file:
 
 ```yaml
 dependencies:
-  background_locator: ^1.1.2+1
+  background_locator: ^1.1.2+2
   ```
 
 ### 2. Install it
