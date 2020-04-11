@@ -59,6 +59,7 @@ func registerPlugins(registry: FlutterPluginRegistry) -> () {
 
 2) In app settings enable `Background Modes` and check `Location Updates`.
 
+![](https://raw.githubusercontent.com/wiki/rekab-app/background_locator/images/background_location_update.png)
 
 3) In `Info.plist` add Key for using location service:
 
