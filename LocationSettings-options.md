@@ -20,3 +20,5 @@
 **`wakeLockTime`:** Timeout in minutes for the service, only for Android, default : `60`
 
 **`autoStop`:** If true the service will stop as soon as app goes to background
+
+> [Stop on app terminate] (https://github.com/rekab-app/background_locator/wiki/Stop-on-app-terminate)
