@@ -1,1 +1,6 @@
-Welcome to the background_locator wiki!
+* [Installation](https://github.com/rekab-app/background_locator/wiki/Installation)
+* [Setup](https://github.com/rekab-app/background_locator/wiki/Setup)
+* [How to use](https://github.com/rekab-app/background_locator/wiki/How-to-use)
+* [Use other plugins in callback](https://github.com/rekab-app/background_locator/wiki/Use-other-plugins-in-callback)
+* [Stop on app terminate](https://github.com/rekab-app/background_locator/wiki/Stop-on-app-terminate)
+* [LocationSettings options](https://github.com/rekab-app/background_locator/wiki/LocationSettings-options)
