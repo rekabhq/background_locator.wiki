@@ -70,7 +70,7 @@ void startLocationService(){
 ```
 
 
-> More detail on [LocationSettings]()
+> More detail on [LocationSettings](https://github.com/rekab-app/background_locator/wiki/LocationSettings-options)
 
 
 3) Unregister the service when you are done:
