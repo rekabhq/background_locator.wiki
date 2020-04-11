@@ -66,3 +66,5 @@ func registerPlugins(registry: FlutterPluginRegistry) -> () {
 NSLocationAlwaysAndWhenInUseUsageDescription
 NSLocationWhenInUseUsageDescription
 ```
+
+![](https://raw.githubusercontent.com/wiki/rekab-app/background_locator/images/location_premissions.png)
