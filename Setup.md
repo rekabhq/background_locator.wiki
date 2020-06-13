@@ -40,7 +40,9 @@
 import background_locator
 
 func registerPlugins(registry: FlutterPluginRegistry) -> () {
-    GeneratedPluginRegistrant.register(with: registry)
+    if (!registry.hasPlugin("BackgroundLocatorPlugin")) {
+        GeneratedPluginRegistrant.register(with: registry)
+    } 
 }
 
 @UIApplicationMain
