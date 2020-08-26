@@ -53,19 +53,27 @@ static void notificationCallback() {
 startLocationService();
 
 void startLocationService(){
-    BackgroundLocator.registerLocationUpdate(
-        callback,
-        //optional
-        androidNotificationCallback: notificationCallback,
-        settings: LocationSettings(
-            //Scroll down to see the different options
-            notificationTitle: "Start Location Tracking example",
-            notificationMsg: "Track location in background exapmle",
-            wakeLockTime: 20,
-            autoStop: false,
-            interval: 1
-        ),
-    );
+    BackgroundLocator.registerLocationUpdate(LocationCallbackHandler.callback,
+        initCallback: LocationCallbackHandler.initCallback,
+        initDataCallback: data,
+        disposeCallback: LocationCallbackHandler.disposeCallback,
+        autoStop: false,
+        iosSettings: IOSSettings(
+            accuracy: LocationAccuracy.NAVIGATION, distanceFilter: 0),
+        androidSettings: AndroidSettings(
+            accuracy: LocationAccuracy.NAVIGATION,
+            interval: 5,
+            distanceFilter: 0,
+            androidNotificationSettings: AndroidNotificationSettings(
+                notificationChannelName: 'Location tracking',
+                notificationTitle: 'Start Location Tracking',
+                notificationMsg: 'Track location in background',
+                notificationBigMsg:
+                    'Background location is on to keep the app up-tp-date with your location. This is required for main features to work properly when the app is not running.',
+                notificationIcon: '',
+                notificationIconColor: Colors.grey,
+                notificationTapCallback:
+                    LocationCallbackHandler.notificationCallback)));
 }
 ```
 
