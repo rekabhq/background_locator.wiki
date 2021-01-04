@@ -26,7 +26,8 @@
             android:exported="true"/>
         <service android:name="rekab.app.background_locator.IsolateHolderService"
             android:permission="android.permission.FOREGROUND_SERVICE"
-            android:exported="true"/>
+            android:exported="true"
+            android:foregroundServiceType = "location"/>
 
         <meta-data
             android:name="flutterEmbedding"
