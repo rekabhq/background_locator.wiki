@@ -18,12 +18,6 @@
 
 2) Add also the following lines to your `AndroidManifest.xml`:
 ```xml
-        <receiver android:name="rekab.app.background_locator.LocatorBroadcastReceiver"
-            android:enabled="true"
-            android:exported="true"/>
-        <service android:name="rekab.app.background_locator.LocatorService"
-            android:permission="android.permission.BIND_JOB_SERVICE"
-            android:exported="true"/>
         <service android:name="rekab.app.background_locator.IsolateHolderService"
             android:permission="android.permission.FOREGROUND_SERVICE"
             android:exported="true"
