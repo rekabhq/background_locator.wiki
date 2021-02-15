@@ -9,7 +9,7 @@ The idea is to register the plugins manually.
 class Application : FlutterApplication(), PluginRegistrantCallback {
     override fun onCreate() {
         super.onCreate()
-        LocatorService.setPluginRegistrant(this)
+        IsolateHolderService.setPluginRegistrant(this)
         FlutterMain.startInitialization(this)
     }
     
